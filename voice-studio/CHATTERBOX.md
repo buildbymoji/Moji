@@ -1,0 +1,2 @@
+# Chatterbox MCP
+Separate from Piper. Run bash setup-chatterbox.sh with Python 3.11 installed. First synthesis downloads model weights; CPU may be slow or run out of RAM. Local MCP endpoint http://127.0.0.1:7861/mcp. For ChatGPT a supported custom MCP connection and authenticated HTTPS endpoint are required; do not make this unauthenticated service public. Keep references local, use authorized recordings only. Without references, all character names use the default voice. Test before deployment. No paid APIs. Codespaces quotas still apply. Code not runtime-tested.
